@@ -4,7 +4,7 @@ import Navbar from "./components/navbar";
 import Home from "./pages/home";
 import Login from "./pages/login";
 import Logout from "./pages/logout";
-
+import Signup from "./pages/Signup";
 function App() {
   const [isAuthenticated, setIsAuthenticated] = useState(false);
 
@@ -26,7 +26,14 @@ function App() {
           path="/logout"
           element={<Logout setIsAuthenticated={setIsAuthenticated} />}
         />
+
+        <Route
+          path="/signup"
+          element={<Signup setIsAuthenticated={setIsAuthenticated} />}
+        />
+
       </Routes>
+
     </Router>
   );
 }
